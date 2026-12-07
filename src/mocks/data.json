@@ -2,7 +2,7 @@
   "en": {
     "header": {
       "name": "beyza",
-      "title": "I am a Frontend Developer...",
+      "title": "I am a Full Stack Developer...",
       "description": "...who likes to craft solid and scalable frontend products with great user experiences.",
       "github": "Github",
       "linkedin": "LinkedIn"
@@ -14,23 +14,34 @@
       { "name": "Redux", "icon": "https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/redux/redux.png" },
       { "name": "Docker", "icon": "https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/docker/docker.png" },
       { "name": "Java", "icon": "https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/java/java.png" },
-      { "name": "Kubernetes", "icon": "https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/kubernetes/kubernetes.png" }
+      { "name": "Kubernetes", "icon": "https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/kubernetes/kubernetes.png" },
+      { "name": "Spring Boot", "icon": "https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/spring-boot/spring-boot.png"},
+      { "name": "PostgreSQL", "icon": "https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/postgresql/postgresql.png"},
+      { "name": "Tailwind CSS", "icon": "https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/tailwind/tailwind.png"}
     ],
     "profile": {
       "title": "Profile",
       "basicMetrics": [
         { "label": "Birth Date", "value": "21.03.2001" },
-        { "label": "City", "value": "Uşak" },
+        { "label": "City", "value": "İstanbul" },
         { "label": "Education", "value": "Karabük University Computer Engineering, 2025" },
-        { "label": "Preferred Role", "value": "Frontend, DevOps & Cloud" }
+        { "label": "Preferred Role", "value": "Full Stack, Backend, Frontend, DevOps & Cloud" }
       ],
       "aboutTitle": "About me",
       "aboutText1": "I am a graduate of Karabük University Computer Engineering. I focus on developing scalable, high-performance web applications and mastering modern cloud and containerization tools.",
-      "aboutText2": "With a strong background in frontend development and cloud technologies, I love crafting clean user interfaces and automating deployment pipelines to build seamless digital products."
+      "aboutText2": "With a strong background in full-stack development and cloud technologies, I love crafting clean user interfaces and automating deployment pipelines to build seamless digital products."
     },
     "projects": {
       "title": "Projects",
-      "list": [
+      "list": [ 
+        {
+          "name": "E-Commerce Website",
+          "description": "A full-stack e-commerce project built with React and Spring Boot, implementing core functionalities such as product catalog, cart, favorites, user authentication, address management, encrypted payment card information, and order history. Utilized PostgreSQL, JWT, BCrypt, and RESTful API technologies.",
+          "tags": ["Java", "Springboot", "PostgreSQL" ,"Javascript", "HTML", "CSS", "React", "Redux", "Tailwind", "Docker"],
+          "github": "https://github.com/stanloona64/E-Commerce",
+          "app": "https://commerce-amber-iota.vercel.app/",
+          "image": "https://i.ibb.co/gLtSr4s5/ecom-ibb.png"
+        },
         {
           "name": "Workintech Pizza",
           "description": "A pizza ordering web application built with React and Tailwind CSS. It features dynamic form validation, interactive option selection, and responsive checkout steps.",
@@ -38,14 +49,6 @@
           "github": "https://github.com/stanloona64/fsweb-s8-challenge-pizza",
           "app": "https://fsweb-s8-challenge-pizza-eta-self.vercel.app",
           "image": "https://i.ibb.co/vCfbGcbD/pizza-pp.png"
-        },
-        {
-          "name": "Pusula",
-          "description": "A web application developed to find the Qibla direction. It is built using basic web components and provides a user-friendly interface.",
-          "tags": ["Javascript", "HTML", "CSS"],
-          "github": "https://github.com/stanloona64/kible-pusulasi/tree/main",
-          "app": "https://stanloona64.github.io/kible-pusulasi/",
-          "image": "https://i.ibb.co/pB2zKWv4/pusula-pp.png"
         }
       ]
     }
@@ -53,7 +56,7 @@
   "tr": {
     "header": {
       "name": "beyza",
-      "title": "Frontend Developer'ım...",
+      "title": "Full Stack Developer'ım...",
       "description": "...harika kullanıcı deneyimlerine sahip, sağlam ve ölçeklenebilir frontend ürünleri tasarlamayı seviyorum.",
       "github": "Github",
       "linkedin": "LinkedIn"
@@ -65,38 +68,41 @@
         { "name": "Redux", "icon": "https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/redux/redux.png" },
         { "name": "Docker", "icon": "https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/docker/docker.png" },
         { "name": "Java", "icon": "https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/java/java.png" },
-        { "name": "Kubernetes", "icon": "https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/kubernetes/kubernetes.png" }
+        { "name": "Kubernetes", "icon": "https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/kubernetes/kubernetes.png" },
+        { "name": "Spring Boot", "icon": "https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/spring-boot/spring-boot.png"},
+        { "name": "PostgreSQL", "icon": "https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/postgresql/postgresql.png"},
+        { "name": "Tailwind CSS", "icon": "https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/tailwind/tailwind.png"}
     ],
     "profile": {
       "title": "Profil",
       "basicMetrics": [
         { "label": "Doğum Tarihi", "value": "21.03.2001" },
-        { "label": "İkamet Şehri", "value": "Uşak" },
+        { "label": "İkamet Şehri", "value": "İstanbul" },
         { "label": "Eğitim Durumu", "value": "Karabük Üniversitesi Bilgisayar Mühendisliği, 2025" },
-        { "label": "Tercih Ettiği Rol", "value": "Frontend, DevOps & Cloud" }
+        { "label": "Tercih Ettiği Rol", "value": "Full Stack, Backend, Frontend, DevOps & Cloud" }
       ],
       "aboutTitle": "Hakkımda",
       "aboutText1": "Karabük Üniversitesi Bilgisayar Mühendisliği mezunuyum. Ölçeklenebilir, yüksek performanslı web uygulamaları geliştirmeye ve modern bulut & konteyner araçlarında uzmanlaşmaya odaklanıyorum.",
-      "aboutText2": "Frontend geliştirme ve bulut teknolojilerindeki güçlü altyapım ile temiz kullanıcı arayüzleri tasarlamayı ve kusursuz dijital ürünler inşa etmek için dağıtım süreçlerini otomatikleştirmeyi seviyorum."
+      "aboutText2": "Full Stack geliştirme ve bulut teknolojilerindeki güçlü altyapım ile temiz kullanıcı arayüzleri tasarlamayı ve kusursuz dijital ürünler inşa etmek için dağıtım süreçlerini otomatikleştirmeyi seviyorum."
     },
     "projects": {
       "title": "Projeler",
       "list": [
+        {
+          "name": "E-Ticaret Web Sitesi",
+          "description": "React ve Spring Boot ile geliştirdiğim full-stack e-ticaret projesinde ürün kataloğu, sepet, favoriler, kullanıcı doğrulaması, adres yönetimi, ödeme kartı bilgilerinin şifrelenmesi ve sipariş geçmişi gibi temel işlevleri gerçekleştirdim. PostgreSQL, JWT, BCrypt ve RESTful API teknolojilerini kullandım.",
+          "tags": ["Java", "Springboot", "PostgreSQL" ,"Javascript", "HTML", "CSS", "React", "Redux", "Tailwind", "Docker", "RESTful API"],
+          "github": "https://github.com/stanloona64/E-Commerce",
+          "app": "https://commerce-amber-iota.vercel.app/",
+          "image": "https://i.ibb.co/gLtSr4s5/ecom-ibb.png"
+        },
         {
           "name": "Workintech Pizza",
           "description": "React ve Tailwind CSS ile geliştirilmiş bir pizza sipariş web uygulaması. Dinamik form doğrulama, interaktif seçenek seçimi ve duyarlı ödeme adımları içerir.",
           "tags": ["react", "tailwind", "redux"],
           "github": "https://github.com/stanloona64/fsweb-s8-challenge-pizza",
           "app": "https://fsweb-s8-challenge-pizza-eta-self.vercel.app",
-          "image": "https://i.ibb.co/vCfbGcbD/pizza-pp.png"
-        },
-        {
-          "name": "Pusula",
-          "description": "Kıble yönünü bulmak için geliştirilmiş bir web uygulaması. Temel web bileşenleri kullanılarak oluşturulmuş, kullanıcı dostu bir arayüz sunar.",
-          "tags": ["Javascript", "HTML", "CSS"],
-          "github": "https://github.com/stanloona64/kible-pusulasi/tree/main",
-          "app": "https://stanloona64.github.io/kible-pusulasi/",
-          "image": "https://i.ibb.co/pB2zKWv4/pusula-pp.png"
+          "image": "https://i.ibb.co/mrq5hVz0/pizza-ibb.png"
         }
       ]
     }
@@ -107,9 +113,7 @@
         "description": "Bir sorunuz ya da isteğiniz mi var, ya da sadece merhaba demek mi istiyorsunuz. O zaman buyrun.",
         "email": "onal.beyza@gmail.com",
         "socials": [
-        { "name": "Twitter", "url": "https://twitter.com", "icon": "twitter" },
-        { "name": "Gmail", "url": "mailto:onal.beyza@gmail.com", "icon": "envelope" },
-        { "name": "Instagram", "url": "https://instagram.com", "icon": "instagram" }
+        { "name": "Gmail", "url": "mailto:onal.beyza@gmail.com", "icon": "envelope" }
         ]
     },
     "en": {
@@ -117,9 +121,7 @@
         "description": "Got a question or proposal, or just want to say hello? Go ahead.",
         "email": "onal.beyza@gmail.com",
         "socials": [
-        { "name": "Twitter", "url": "https://twitter.com", "icon": "twitter" },
-        { "name": "Gmail", "url": "mailto:onal.beyza@gmail.com", "icon": "envelope" },
-        { "name": "Instagram", "url": "https://instagram.com", "icon": "instagram" }
+        { "name": "Gmail", "url": "mailto:onal.beyza@gmail.com", "icon": "envelope" }
         ]
     }
     }
