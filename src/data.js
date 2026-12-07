@@ -2,7 +2,7 @@ export const data = {
     en: {
         header: {
             name: "beyza",
-            title: "I am a Frontend Developer...",
+            title: "I am a Full Stack Developer...",
             description: "...who likes to craft solid and scalable frontend products with great user experiences.",
             github: "Github",
             linkedin: "LinkedIn"
@@ -39,7 +39,7 @@ export const data = {
                 { label: "Birth Date", value: "21.03.2001" },
                 { label: "City", value: "Uşak" },
                 { label: "Education", value: "Karabük University Computer Engineering, 2025" },
-                { label: "Preferred Role", value: "Frontend, DevOps & Cloud" },
+                { label: "Preferred Role", value: "Full Stack, Backend, Frontend, DevOps & Cloud" },
             ],
             aboutTitle: "About me",
             aboutText1: "I am a graduate of Karabük University Computer Engineering. I focus on developing scalable, high-performance web applications and mastering modern cloud and containerization tools.",
@@ -74,7 +74,7 @@ export const data = {
     tr: {
         header: {
             name: "beyza",
-            title: "Ben Frontend Developer'ım...",
+            title: "Ben Full Stack Developer'ım...",
             description: "...harika kullanıcı deneyimlerine sahip, sağlam ve ölçeklenebilir arayüzler tasarlamayı seven.",
             github: "Github",
             linkedin: "LinkedIn"
@@ -111,7 +111,7 @@ export const data = {
                 { label: "Doğum Tarihi", value: "21.03.2001" },
                 { label: "İkamet Şehri", value: "Uşak" },
                 { label: "Eğitim Durumu", value: "Karabük Üniversitesi Bilgisayar Mühendisliği, 2025" },
-                { label: "Tercih Ettiği Rol", value: "Frontend, DevOps & Cloud" },
+                { label: "Tercih Ettiği Rol", value: "Full Stack, Backend, Frontend, DevOps & Cloud" },
             ],
             aboutTitle: "Hakkımda",
             aboutText1: "Karabük Üniversitesi Bilgisayar Mühendisliği mezunuyum. Ölçeklenebilir, yüksek performanslı web uygulamaları geliştirmeye ve modern bulut & konteyner teknolojilerinde uzmanlaşmaya odaklanıyorum.",
